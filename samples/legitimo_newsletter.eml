@@ -1,0 +1,31 @@
+Return-Path: <news@tiendaejemplo.com>
+Received: from mail.tiendaejemplo.com (mail.tiendaejemplo.com [203.0.113.10])
+ by mx.ejemplo.com; Mon, 7 Dec 2026 10:00:00 -0500
+Authentication-Results: mx.ejemplo.com; spf=pass
+ smtp.mailfrom=tiendaejemplo.com; dkim=pass header.d=tiendaejemplo.com;
+ dmarc=pass header.from=tiendaejemplo.com
+From: "Tienda Ejemplo" <news@tiendaejemplo.com>
+To: cliente@ejemplo.com
+Subject: Novedades de diciembre en Tienda Ejemplo
+Date: Mon, 07 Dec 2026 10:00:00 -0500
+Message-ID: <news-202612@tiendaejemplo.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6981438887482847870=="
+
+--===============6981438887482847870==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hola, conoce las novedades de este mes en https://www.tiendaejemplo.com/noved=
+ades
+
+--===============6981438887482847870==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hola, conoce las novedades de este mes.</p><p><a href=3D"https=
+://www.tiendaejemplo.com/novedades">Ver novedades</a></p></body></html>
+
+--===============6981438887482847870==--

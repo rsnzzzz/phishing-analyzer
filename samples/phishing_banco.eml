@@ -1,0 +1,52 @@
+Return-Path: <bounce@mail-srv88.top>
+Received: from mail-srv88.top (unknown [185.220.101.45]) by mx.ejemplo.com
+ with ESMTP id 4F2A1; Mon, 7 Dec 2026 08:14:02 -0500
+Authentication-Results: mx.ejemplo.com; spf=fail smtp.mailfrom=mail-srv88.top;
+ dkim=none; dmarc=fail header.from=bancolombla-seguridad.com
+From: "Bancolombia Seguridad" <alertas@bancolombla-seguridad.com>
+Reply-To: soporte.cuentas@gmail-verifica.xyz
+To: cliente@ejemplo.com
+Subject:
+ URGENTE: Su cuenta ha sido bloqueada - verifique su identidad en 24 horas
+Date: Mon, 07 Dec 2026 08:14:00 -0500
+Message-ID: <20261207081400.4F2A1@mail-srv88.top>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0047338629974648869=="
+
+--===============0047338629974648869==
+Content-Type: multipart/alternative;
+ boundary="===============4474689049640296393=="
+
+--===============4474689049640296393==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Estimado cliente, su cuenta ha sido bloqueada. Verifique su identidad en 24 h=
+oras para evitar el cierre: https://bit.ly/3xYzBanco
+
+--===============4474689049640296393==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Estimado cliente,</p>
+<p>Detectamos actividad inusual y su cuenta ha sido <b>bloqueada</b>. Verifiq=
+ue su identidad en las proximas 24 horas para evitar el cierre definitivo.</p>
+<p><a href=3D"http://185.220.101.45/bancolombia/login.php">https://www.bancol=
+ombia.com/personas</a></p>
+<p>Si no actualiza sus datos y su clave, su cuenta sera suspendida.</p>
+<p>Tambien puede ingresar aqui: <a href=3D"https://bit.ly/3xYzBanco">Confirma=
+r identidad</a></p>
+</body></html>
+
+--===============4474689049640296393==--
+
+--===============0047338629974648869==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Extracto_Diciembre.pdf.exe"
+MIME-Version: 1.0
+
+TVqQACBmYWtlIHBheWxvYWQgZm9yIHRlc3Rpbmcgb25seQ==
+
+--===============0047338629974648869==--
