@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-analyzer"
+version = "1.0.0"
+description = "Triaje de correos sospechosos (.eml) para analistas SOC: SPF/DKIM/DMARC, suplantación, enlaces, adjuntos, IOCs y puntuación de riesgo"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Miguel Reyes Sánchez" }]
+keywords = ["phishing", "soc", "email-security", "threat-intelligence", "dfir"]
+dependencies = ["ioc-hunter @ git+https://github.com/rsnzzzz/ioc-hunter"]
+
+[project.urls]
+Repository = "https://github.com/rsnzzzz/phishing-analyzer"
+
+[project.scripts]
+phishing-analyzer = "phishing_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["phishing_analyzer"]
